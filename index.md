@@ -2857,3 +2857,5 @@ summaries_2026-11-28.json
 summaries_2026-11-29.json
 
 summaries_2026-11-30.json
+
+summaries_2026-12-02.json
